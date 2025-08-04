@@ -1,0 +1,553 @@
+body {
+  background-color: #000000;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.netflix-logo-animated {
+  font-family: 'Bebas Neue', sans-serif;
+
+  font-size: 20px;  --bs-navbar-color: rgba(var(--bs-emphasis-color-rgb), 0.65);
+
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: #e50914;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.netflix-n-animated {
+  font-size: 2rem;
+  line-height: 0.7;
+  color: white;
+  background-color: #e50914;
+  padding: 0 0.15em;
+  margin-right: 0.05em;
+  border-radius: 3px;
+  box-shadow: 3px 3px 5px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.netflix-logo-animated:hover {
+  transform: scale(1.05);
+}
+
+.netflix-logo-animated:hover .netflix-n-animated {
+  transform: rotate(-10deg);
+  background-color: #b2070a;
+}
+  .hero-banner h1 {
+    font-size: 3rem;
+  }
+
+  .hero-banner p {
+    max-width: 400px;
+  }
+  @media (max-width: 768px) {
+    .d-flex {
+      flex: column;
+      gap: 10px;
+      padding-bottom: 20px;
+    }
+
+  
+    .form-control {
+      min-width: 100%;
+    }
+  
+    .dropdown {
+      width: 100%;
+    }
+  
+    .dropdown .btn {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .dropdown-menu {
+      width: 100%;
+    }
+  }
+  
+  .form-control.me-2[type="search"] {
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(102, 101, 101, 0.897);
+    border-radius: px;
+    color: #000000;
+    padding: 10px 16px 10px 40px;
+    font-size: 14px;
+    width: 320px;
+    transition: all 0.3s ease;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgba(000,000,000)" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 16px center;
+    background-size: 16px;
+  }
+  
+  /* Rest of the styles remain the same */
+/* Netflix-Inspired Dropdown Button */
+/* Netflix-style Button */
+.btn.btn-secondary.dropdown-toggle {
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background-color: #e50914;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover effect */
+.btn.btn-secondary.dropdown-toggle:hover {
+  background-color: #f40612;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Focus/Active effect */
+.btn.btn-secondary.dropdown-toggle:focus,
+.btn.btn-secondary.dropdown-toggle:active {
+  background-color: #b2070f;
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  z-index: 1000;
+  display: none;
+  min-width: 200px;
+  padding: 0.5rem 0;
+  margin-top: 0.5rem;
+  background-color: rgba(0, 0, 0, 0.9);
+  border: 1px solid #333;
+  border-radius: 4px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.3s ease;
+  flex-direction: column;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Show dropdown */
+.dropdown-menu.show {
+  display: flex;
+  width: 62px;
+  height: 35px;
+  margin-left: -120px;
+}
+
+.dropdown-menu.show::after {
+  content: "";
+  position: absolute;
+  /* You can add top/left/right styles as needed */
+}
+
+/* Dropdown Items */
+.dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  color: #e5e5e5;
+  font-weight: 400;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.dropdown-item:hover {
+  color: #fff;
+  background-color: rgba(229, 9, 20, 0.1);
+  border-left: 3px solid #e50914;
+}
+
+.dropdown-item:active {
+  background-color: rgba(229, 9, 20, 0.2);
+}
+
+.dropdown-divider {
+  height: 1px;
+  margin: 0.5rem 0;
+  background-color: #333;
+}
+
+/* Search Input Rounded */
+.form-control.me-2[type="search"] {
+  border-radius: 75px;
+}
+
+/* === Responsive Design with Flex === */
+@media (max-width: 768px) {
+  .btn.btn-secondary.dropdown-toggle {
+    padding: 0.4rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .dropdown-menu.show {
+    width: 100%;
+    margin-left: 0;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .dropdown-item {
+    padding: 0.5rem 1rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn.btn-secondary.dropdown-toggle {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+
+  .dropdown-menu.show {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+}
+
+.netflix-modal {
+  background-color: #181818;
+  color: #fff;
+  border-radius: 6px;
+  border: none;
+}
+
+.netflix-modal-header {
+  border-bottom: 1px solid #333;
+  padding: 20px 24px;
+}
+
+.netflix-modal-header .modal-title {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.netflix-modal-body {
+  padding: 20px 24px;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.netflix-modal-footer {
+  border-top: 1px solid #333;
+  padding: 16px 24px;
+  justify-content: space-between;
+}
+
+/* Netflix style buttons */
+.netflix-btn-secondary {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #6d6d6d;
+  border-radius: 4px;
+  padding: 8px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.netflix-btn-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.netflix-btn-primary {
+  background-color: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.netflix-btn-primary:hover {
+  background-color: #f6121d;
+}
+
+.netflix-watch-button {
+  background-color: #e50914;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.netflix-watch-button:hover {
+  background-color: #f6121d;
+}
+
+/* Dark overlay */
+.modal-backdrop {
+  background-color: rgba(0, 0, 0, 0.8);
+}
+
+.modal-backdrop.show {
+  opacity: 1;
+}
+/* Netflix Trending Now Section */
+.container.my-4 {
+  padding: 0 4%; /* Netflix uses about 4% side padding */
+  margin-bottom: 3rem;
+}
+
+.container.my-4 h4 {
+  font-size: 1.4vw;
+  font-weight: 500;
+  color: #e5e5e5; /* Netflix's off-white text color */
+  margin-bottom: 1rem;
+}
+
+.d-flex.overflow-auto {
+  display: flex;
+  gap: 0.4vw; /* Small gap between items */
+  padding: 0.5rem 0; /* Padding for hover effect */
+  scrollbar-width: none; /* Hide scrollbar in Firefox */
+}
+
+.d-flex.overflow-auto::-webkit-scrollbar {
+  display: none; /* Hide scrollbar in Chrome/Safari */
+}
+
+.d-flex.overflow-auto img {
+  width: 11.5vw; /* Responsive width */
+  min-width: 150px; /* Minimum size */
+  height: auto; /* Maintain aspect ratio */
+  aspect-ratio: 2/3; /* Standard movie poster ratio */
+  border-radius: 4px;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.d-flex.overflow-auto img:hover {
+  transform: scale(1.1); /* Slight zoom on hover */
+  z-index: 2; /* Bring to front */
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5); /* Shadow effect */
+}
+
+/* Netflix-style scroll hint */
+.d-flex.overflow-auto {
+  position: relative;
+}
+
+.d-flex.overflow-auto::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  width: 60px;
+  background: linear-gradient(90deg, transparent, #141414);
+  pointer-events: none;
+}
+ /* Netflix Grid Container */
+ .netflix-grid-container {
+  padding: 2rem 4%;
+}
+
+.netflix-grid-title {
+  font-size: 1.4rem;
+  font-weight: 500;
+  color: #e5e5e5;
+  margin-bottom: 1rem;
+}
+
+/* Netflix Grid Layout */
+.netflix-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 1rem;
+  overflow: hidden;
+}
+
+@media (min-width: 768px) {
+  .netflix-grid {
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .netflix-grid {
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  }
+}
+
+/* Netflix Card Styles */
+.netflix-card {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  aspect-ratio: 2/3;
+}
+
+
+.card-image {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Hover Content */
+
+.hover-content {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0.7) 50%, rgba(0,0,0,0.5) 100%);
+  padding: 1rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: grid;
+  flex-direction: flex;
+  justify-content: center;
+}
+
+.netflix-card:hover .hover-content {
+  opacity: 1;
+}
+
+.netflix-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  z-index: 10;
+}
+
+/* Card Header */
+.card-header {
+  margin-bottom: 1rem;
+}
+
+.netflix-logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #e50914;
+  letter-spacing: -1px;
+}
+
+/* Card Sections */
+.card-section {
+  margin-bottom: 1rem;
+}
+
+.card-section h4 {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #e5e5e5;
+}
+
+.card-tag {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.card-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.badge {
+  background-color: rgba(109, 109, 110, 0.7);
+  padding: 0.25rem 0.5rem;
+  border-radius: 3px;
+  font-size: 0.7rem;
+  font-weight: 500;
+}
+
+/* Card Footer */
+.card-footer {
+  margin-top: auto;
+}
+.small{
+  color: #6d6d6d;
+}
+.text-muted text-decoration-none{
+  color: #6d6d6d;
+}
+.action-buttons {
+  display: flex;
+  gap: 0.8rem;
+  align-items: center;
+}
+
+.play-button {
+  background-color: white;
+  color: black;
+  border: none;
+  padding: 0.4rem 1rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.play-button:hover {
+  background-color: rgba(255,255,255,0.8);
+}
+
+.info-button {
+  background-color: rgba(238, 8, 8, 0.7);
+  color: white;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.info-button:hover {
+  background-color: rgba(109, 109, 110, 0.5);
+}
+.modal-content {
+  background-color: #000;
+  border-radius: 0;
+}

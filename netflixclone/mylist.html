@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Netflix Style Tabs</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+   
+body {
+  background-color: #000000;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  color: white;
+  margin: 0;
+  padding: 0;
+}
+
+.netflix-logo-animated {
+  font-family: 'Bebas Neue', sans-serif;
+
+  font-size: 20px;  --bs-navbar-color: rgba(var(--bs-emphasis-color-rgb), 0.65);
+
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: #e50914;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.netflix-n-animated {
+  font-size: 2rem;
+  line-height: 0.7;
+  color: white;
+  background-color: #e50914;
+  padding: 0 0.15em;
+  margin-right: 0.05em;
+  border-radius: 3px;
+  box-shadow: 3px 3px 5px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  display: inline-block;
+}
+
+.netflix-logo-animated:hover {
+  transform: scale(1.05);
+}
+
+.netflix-logo-animated:hover .netflix-n-animated {
+  transform: rotate(-10deg);
+  background-color: #b2070a;
+}
+  .hero-banner h1 {
+    font-size: 3rem;
+  }
+
+  .hero-banner p {
+    max-width: 400px;
+  }
+  @media (max-width: 768px) {
+    .d-flex {
+      flex: column;
+      gap: 10px;
+      padding-bottom: 20px;
+    }
+
+  
+    .form-control {
+      min-width: 100%;
+    }
+  
+    .dropdown {
+      width: 100%;
+    }
+  
+    .dropdown .btn {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .dropdown-menu {
+      width: 100%;
+    }
+  }
+  
+  .form-control.me-2[type="search"] {
+    background-color: rgba(255, 255, 255, 0.75);
+    border: 1px solid rgba(102, 101, 101, 0.897);
+    border-radius: px;
+    color: #000000;
+    padding: 10px 16px 10px 40px;
+    font-size: 14px;
+    width: 220px;
+    transition: all 0.3s ease;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="rgba(000,000,000)" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>');
+    background-repeat: no-repeat;
+    background-position: 16px center;
+    background-size: 16px;
+  }
+  
+  /* Rest of the styles remain the same */
+/* Netflix-Inspired Dropdown Button */
+/* Netflix-style Button */
+.btn.btn-secondary.dropdown-toggle {
+  padding: 0.5rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #fff;
+  background-color: #e50914;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Hover effect */
+.btn.btn-secondary.dropdown-toggle:hover {
+  background-color: #f40612;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Focus/Active effect */
+.btn.btn-secondary.dropdown-toggle:focus,
+.btn.btn-secondary.dropdown-toggle:active {
+  background-color: #b2070f;
+  transform: translateY(0);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Dropdown Menu */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  z-index: 1000;
+  display: none;
+  min-width: 200px;
+  padding: 0.5rem 0;
+  margin-top: 0.5rem;
+  background-color: rgba(0, 0, 0, 0.9);
+  border: 1px solid #333;
+  border-radius: 4px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  animation: fadeIn 0.3s ease;
+  flex-direction: column;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Show dropdown */
+.dropdown-menu.show {
+  display: flex;
+  width: 62px;
+  height: 35px;
+  margin-left: -120px;
+}
+
+.dropdown-menu.show::after {
+  content: "";
+  position: absolute;
+  /* You can add top/left/right styles as needed */
+}
+
+/* Dropdown Items */
+.dropdown-item {
+  display: block;
+  width: 100%;
+  padding: 0.75rem 1.5rem;
+  color: #e5e5e5;
+  font-weight: 400;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border-left: 3px solid transparent;
+}
+
+.dropdown-item:hover {
+  color: #fff;
+  background-color: rgba(229, 9, 20, 0.1);
+  border-left: 3px solid #e50914;
+}
+
+.dropdown-item:active {
+  background-color: rgba(229, 9, 20, 0.2);
+}
+
+.dropdown-divider {
+  height: 1px;
+  margin: 0.5rem 0;
+  background-color: #333;
+}
+
+/* Search Input Rounded */
+.form-control.me-2[type="search"] {
+  border-radius: 75px;
+}
+
+/* === Responsive Design with Flex === */
+@media (max-width: 768px) {
+  .btn.btn-secondary.dropdown-toggle {
+    padding: 0.4rem 1rem;
+    font-size: 0.9rem;
+  }
+
+  .dropdown-menu.show {
+    width: 100%;
+    margin-left: 0;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .dropdown-item {
+    padding: 0.5rem 1rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .btn.btn-secondary.dropdown-toggle {
+    width: 100%;
+    font-size: 0.85rem;
+  }
+
+  .dropdown-menu.show {
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+  }
+}
+    .nav-tabs {
+      border-bottom: 2px solid #e50914;
+    }
+
+    .nav-tabs .nav-link {
+      color: #aaa;
+      font-size: 18px;
+      border: none;
+      border-radius: 0;
+      padding: 12px 20px;
+    }
+
+    .nav-tabs .nav-link.active {
+      color: #fff;
+      background-color: #e50914;
+      border: none;
+    }
+
+    .tab-content {
+      background-color: #1c1c1c;
+      padding: 30px;
+      margin-top: 20px;
+      border-radius: 5px;
+    }
+
+    h2 {
+      color: #e50914;
+    }
+    .card {
+        background-color: #1c1c1c;
+        color: #fff;
+        border: none;
+        transition: transform 0.2s;
+      }
+      .card:hover {
+        transform: scale(1.03);
+      }
+      .card-img-top {
+        height: 200px;
+        object-fit: cover;
+      }
+      .container {
+        padding-top: 60px;
+      }
+      h1 {
+        text-align: center;
+        margin-top: 60px;
+        color: #e50914;
+      }
+      
+    .episode-list {
+      padding: 0 4%;
+      margin-bottom: 3rem;
+    }
+    
+    .episode-card {
+      background-color: var(--netflix-gray);
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.3s;
+      margin-bottom: 1rem;
+      cursor: pointer;
+    }
+    
+    .episode-card:hover {
+      transform: scale(1.03);
+    }
+    
+    .episode-thumbnail {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 aspect ratio */
+      background-size: cover;
+      background-position: center;
+    }
+    
+    .episode-number {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background-color: rgba(0,0,0,0.7);
+      padding: 0.2rem 0.5rem;
+      border-radius: 4px;
+      font-weight: bold;
+    }
+    
+    .episode-info {
+      padding: 1rem;
+    }
+    
+    .episode-title {
+      font-weight: bold;
+      margin-bottom: 0.5rem;
+    }
+    
+    .episode-description {
+      color: var(--netflix-light-gray);
+      font-size: 0.9rem;
+    }
+    
+    .my-list-section {
+      padding: 0 4%;
+      margin-bottom: 3rem;
+    }
+    
+    .list-title {
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin-bottom: 1rem;
+    }
+    
+    .content-row {
+      display: flex;
+      overflow-x: auto;
+      padding-bottom: 1rem;
+      gap: 0.5rem;
+    }
+    
+    .content-row::-webkit-scrollbar {
+      display: none;
+    }
+    
+    .content-card {
+      flex: 0 0 auto;
+      width: 220px;
+      border-radius: 4px;
+      overflow: hidden;
+      transition: transform 0.3s;
+    }
+    
+    .content-card:hover {
+      transform: scale(1.1);
+      z-index: 10;
+    }
+    
+    .content-thumbnail {
+      width: 100%;
+      height: 0;
+      padding-bottom: 150%;
+      background-size: cover;
+      background-position: center;
+    }
+    .episode-list{
+      margin-top :50px;
+    }
+    
+  </style>
+</head>
+<body>
+  
+<nav class="navbar fixed-top navbar-expand-lg navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand netflix-logo-animated" href="#">
+      <span class="netflix-n-animated">N</span>ETFLIX
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item"><a class="nav-link" href="/netfilx/home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">TV Shows</a></li>
+        <li class="nav-item"><a class="nav-link" href="/movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Games</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">New & Famous</a></li>
+        <li class="nav-item"><a class="nav-link" href="/mylist.html">My List</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Browse by Language</a></li>
+      </ul>
+
+      <form class="d-flex me-3">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+      </form>
+
+      <div class="dropdown">
+        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton2" data-bs-toggle="dropdown" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="35" height="35" fill="currentColor"><path d="M12 2C17.52 2 22 6.48 22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2ZM6.02332 15.4163C7.49083 17.6069 9.69511 19 12.1597 19C14.6243 19 16.8286 17.6069 18.2961 15.4163C16.6885 13.9172 14.5312 13 12.1597 13C9.78821 13 7.63095 13.9172 6.02332 15.4163ZM12 11C13.6569 11 15 9.65685 15 8C15 6.34315 13.6569 5 12 5C10.3431 5 9 6.34315 9 8C9 9.65685 10.3431 11 12 11Z"></path></svg>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="dropdownMenuButton2">
+          <li><a class="dropdown-item active" href="#">User</a></li>
+          <li><a class="dropdown-item" href="/nav.html">Child</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+<br>
+  <!-- Episode List -->
+  <section class="episode-list">
+    <h2 class="list-title">Season 1</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="episode-card" data-bs-toggle="modal" data-bs-target="#netflixModal" data-episode="1">
+          <div class="episode-thumbnail" style="background-image: url('https://image.tmdb.org/t/p/w500/9PqD3wSIjntyJDBzMNuxuKHwpUD.jpg');">
+            <span class="episode-number">Episode 1</span>
+          </div>
+          <div class="episode-info">
+            <div class="episode-title">The Homecoming</div>
+            <div class="episode-description">After years away, a prodigal son returns to Ransom Canyon, stirring up old tensions between two rival families.</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="episode-card" data-bs-toggle="modal" data-bs-target="#netflixModal" data-episode="2">
+          <div class="episode-thumbnail" style="background-image: url('./netfilx/images/The\ Batman\ 2022.jpg');">
+            <span class="episode-number">Episode 2</span>
+          </div>
+          <div class="episode-info">
+            <div class="episode-title">Old Wounds</div>
+            <div class="episode-description">A violent confrontation forces both families to confront their shared history as new alliances begin to form.</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="episode-card" data-bs-toggle="modal" data-bs-target="#netflixModal" data-episode="3">
+          <div class="episode-thumbnail" style="background-image: url('https://image.tmdb.org/t/p/w500/9PqD3wSIjntyJDBzMNuxuKHwpUD.jpg');">
+            <span class="episode-number">Episode 3</span>
+          </div>
+          <div class="episode-info">
+            <div class="episode-title">Blood and Water</div>
+            <div class="episode-description">A shocking revelation threatens to upend the fragile peace between the families as a new threat emerges.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="row mt-3">
+      <div class="col-md-4">
+        <div class="episode-card" data-bs-toggle="modal" data-bs-target="#netflixModal" data-episode="4">
+          <div class="episode-thumbnail" style="background-image: url('https://image.tmdb.org/t/p/w500/9PqD3wSIjntyJDBzMNuxuKHwpUD.jpg');">
+            <span class="episode-number">Episode 4</span>
+          </div>
+          <div class="episode-info">
+            <div class="episode-title">The Prodigal</div>
+            <div class="episode-description">As tensions rise, an unexpected visitor arrives in town, forcing both families to confront their past.</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="episode-card" data-bs-toggle="modal" data-bs-target="#netflixModal" data-episode="5">
+          <div class="episode-thumbnail" style="background-image: url('https://image.tmdb.org/t/p/w500/9PqD3wSIjntyJDBzMNuxuKHwpUD.jpg');">
+            <span class="episode-number">Episode 5</span>
+          </div>
+          <div class="episode-info">
+            <div class="episode-title">The Reckoning</div>
+            <div class="episode-description">A violent storm forces the families to work together, revealing surprising connections between them.</div>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="episode-card" data-bs-toggle="modal" data-bs-target="#netflixModal" data-episode="6">
+          <div class="episode-thumbnail" style="background-image: url('https://image.tmdb.org/t/p/w500/9PqD3wSIjntyJDBzMNuxuKHwpUD.jpg');">
+            <span class="episode-number">Episode 6</span>
+          </div>
+          <div class="episode-info">
+            <div class="episode-title">The Standoff</div>
+            <div class="episode-description">A long-buried secret comes to light, forcing both families to choose between revenge and reconciliation.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Netflix Clone</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+<!-- Navbar -->
+
+<nav class="navbar fixed-top navbar-expand-lg navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand netflix-logo-animated" href="#">
+      <span class="netflix-n-animated">N</span>ETFLIX
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarScroll" aria-controls="navbarScroll" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarScroll">
+      <ul class="navbar-nav me-auto my-2 my-lg-0 navbar-nav-scroll" style="--bs-scroll-height: 100px;">
+        <li class="nav-item"><a class="nav-link" href="./home.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">TV Shows</a></li>
+        <li class="nav-item"><a class="nav-link" href="/movies.html">Movies</a></li>
+        <li class="nav-item"><a class="nav-link" href="/nav.html">Games</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">New & Famous</a></li>
+        <li class="nav-item"><a class="nav-link" href="/mylist.html">My List</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">Browse by Language</a></li>
+      </ul>
+
+      <form class="d-flex me-3">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+      </form>
+
+      <div class="dropdown">
+        <button class="btn btn-secondary dropdown-toggle" type="button" id="dropdownMenuButton2" data-bs-toggle="dropdown" aria-expanded="false">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="35" height="35" fill="currentColor"><path d="M12 2C17.52 2 22 6.48 22 12C22 17.52 17.52 22 12 22C6.48 22 2 17.52 2 12C2 6.48 6.48 2 12 2ZM6.02332 15.4163C7.49083 17.6069 9.69511 19 12.1597 19C14.6243 19 16.8286 17.6069 18.2961 15.4163C16.6885 13.9172 14.5312 13 12.1597 13C9.78821 13 7.63095 13.9172 6.02332 15.4163ZM12 11C13.6569 11 15 9.65685 15 8C15 6.34315 13.6569 5 12 5C10.3431 5 9 6.34315 9 8C9 9.65685 10.3431 11 12 11Z"></path></svg>
+        </button>
+        <ul class="dropdown-menu dropdown-menu-dark" aria-labelledby="dropdownMenuButton2">
+          <li><a class="dropdown-item active" href="#">User</a></li>
+          <li><a class="dropdown-item" href="/nav.html">Child</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</nav>
+  <!-- Hero Section -->
+  <div class="hero-banner text-white d-flex align-items-end" style="background-image: url('images/Sam\ Wilson\ Captain\ America_.jpg'); height: 500px; background-size: cover; padding: 2rem;">
+    <div>
+      <h1>BRAVE NEW SOLDIER🎬</h1>
+      <p>Some catchy description goes here...</p>
+      <button class="btn btn-light btn-sm me-2"><i class="fas fa-play"></i> Play</button>
+      <button class="btn btn-secondary btn-sm"><i class="fas fa-info-circle"></i> More Info</button>
+      <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary netflix-watch-button" data-bs-toggle="modal" data-bs-target="#netflixModal">
+  Watch Here
+</button>
+
+<!-- Modal -->
+<div class="modal fade" id="netflixModal" tabindex="-1" aria-labelledby="netflixModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content netflix-modal">
+      <div class="modal-header netflix-modal-header">
+        <h5 class="modal-title" id="netflixModalLabel">Would you like to watch here?</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body netflix-modal-body">
+        <p>Upgrade to our Basic plan for an additional ₹150/month to start watching here. With your current plan, you can watch on your phone and tablet.</p>
+      </div>
+      <div class="modal-footer netflix-modal-footer">
+        <button type="button" class="btn netflix-btn-secondary" data-bs-dismiss="modal">No Thanks</button>
+        <button type="button" class="btn netflix-btn-primary">Upgrade to Basic</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    </div>
+  </div>
+
+  
+  <!-- Movie Sections -->
+  <div class="container my-4">
+    <h4 class="text-white mb-3">Trending Now</h4>
+    <div class="d-flex overflow-auto">
+      <img src="images/7d01e299-4115-4a3d-82bb-ce1ff86d5224.jpg" class="me-2" width="150" height="225" alt="Movie 1">
+      <img src="images/66fb34a2-a072-40fb-bcc9-2ac1321dee82.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/b55d78fd-94d2-47b5-8833-3bf77813cd14.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/eb0613b9-a5c6-4dbf-b9a4-43e4c86f13c3.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/66fb34a2-a072-40fb-bcc9-2ac1321dee82.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/greyman.jpg" class="me-2" width="150" height="225" alt="Movie 3">
+
+ 
+    </div>
+    <h4 class="text-white mb-3">Trending Now</h4>
+    <div class="d-flex overflow-auto">
+      <img src="images/Dark.jpg" class="me-2" width="150" height="225" alt="Movie 1">
+      <img src="images/66fb34a2-a072-40fb-bcc9-2ac1321dee82.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/greyman.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/66fb34a2-a072-40fb-bcc9-2ac1321dee82.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/homles.jpg" class="me-2" width="150" height="225" alt="Movie 2">
+      <img src="images/66fb34a2-a072-40fb-bcc9-2ac1321dee82.jpg" class="me-2" width="150" height="225" alt="Movie 3">
+    </div>
+  </div>
+  
+  <div class="netflix-grid-container">
+    <h2 class="netflix-grid-title">Popular on Netflix</h2>
+    <div class="netflix-grid">
+      <!-- Card 1 -->
+      <div class="netflix-card">
+        <div class="card-image">
+          <img src="images/eb0613b9-a5c6-4dbf-b9a4-43e4c86f13c3.jpg" alt="Movie Poster">
+          <div class="hover-content">
+            <div class="card-header">
+              <div class="netflix-logo">NETFLIX</div>
+            </div>
+            <div class="card-section">
+              <h4>Because you watched How To Make Millions Before</h4>
+              <div class="card-tag">YOU</div>
+              <div class="card-badges">
+                <span class="badge">New Season</span>
+                <span class="badge">When Life Gives You Tang</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <div class="action-buttons">
+                <button class="play-button"><i class="fa fa -play-fill"></i> Play</button>
+                <button class="info-button"><i class="bi bi-info-circle"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Card 2 -->
+      <div class="netflix-card">
+        <div class="card-image">
+          <img src="images/Adolescence Netflix 2025.jpg" alt="Movie Poster">
+          <div class="hover-content">
+            <div class="card-header">
+              <div class="netflix-logo">NETFLIX</div>
+            </div>
+            <div class="card-section">
+              <h4>Today's Top Picks for You</h4>
+              <div class="card-tag">LOAD</div>
+              <div class="card-badges">
+                <span class="badge">Recently added</span>
+                <span class="badge">New Debbie</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <div class="action-buttons">
+                <button class="play-button"><i class="bi bi-play-fill"></i> Play</button>
+                <button class="info-button"><i class="bi bi-info-circle"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Card 3 -->
+      <div class="netflix-card">
+        <div class="card-image">
+          <img src="images/greyman.jpg" alt="Movie Poster">
+          <div class="hover-content">
+            <div class="card-header">
+              <div class="netflix-logo">NETFLIX</div>
+            </div>
+            <div class="card-section">
+              <h4>Animation</h4>
+              <div class="card-tag">ADD-LESCENCE</div>
+              <div class="card-badges">
+                <span class="badge">U/A 16+ | Limited Series</span>
+                <span class="badge">Intimate • Emotional • Thriller</span>
+              </div>
+            </div>
+            <div class="card-footer">
+              <div class="action-buttons">
+                <button class="play-button"><i class="bi bi-play-fill"></i> Play</button>
+                <button class="info-button"><i class="bi bi-info-circle"></i></button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  <!-- Card 4-->
+  <div class="netflix-card">
+    <div class="card-image">
+      <img src="images/you2.jpg" alt="Movie Poster">
+      <div class="hover-content">
+        <div class="card-header">
+          <div class="netflix-logo">NETFLIX</div>
+        </div>
+        <div class="card-section">
+          <h4>Today's Top Picks for You</h4>
+          <div class="card-tag">LOAD</div>
+          <div class="card-badges">
+            <span class="badge">Recently added</span>
+            <span class="badge">New Debbie</span>
+          </div>
+        </div>
+        <div class="card-footer">
+          <div class="action-buttons">
+            <button class="play-button"><i class="bi bi-play-fill">
+              
+            </i> Play</button>
+            <button class="info-button"><i class="bi bi-info-circle"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+      <!-- Add more cards as needed -->
+      <!-- Card 4-12 would go here with different content -->
+      
+    </div>
+  </div>
+ 
+
+
+
+
+
+  <!-- Footer -->
+ <!-- Netflix-Style Footer -->
+<footer class="bg-black text-muted pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-4 g-4">
+      <div class="col">
+        <h6 class="text-uppercase text-danger">MyCinema</h6>
+        <p class="small">Your go-to place for booking the latest movies and theatre shows.</p>
+      </div>
+      <div class="col">
+        <h6 class="text-uppercase text-danger">Browse</h6>
+        <ul class="list-unstyled small">
+          <li><a href="index.html" class="text-muted text-decoration-none">Home</a></li>
+          <li><a href="movies.html" class="text-muted text-decoration-none">Movies</a></li>
+          <li><a href="theatres.html" class="text-muted text-decoration-none">Theatres</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h6 class="text-uppercase text-danger">Support</h6>
+        <ul class="list-unstyled small">
+          <li><a href="#" class="text-muted text-decoration-none">Help Center</a></li>
+          <li><a href="#" class="text-muted text-decoration-none">Privacy</a></li>
+          <li><a href="#" class="text-muted text-decoration-none">Terms of Use</a></li>
+        </ul>
+      </div>
+      <div class="col">
+        <h6 class="text-uppercase text-danger">Follow Us</h6>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-danger"><i class="bi bi-facebook fs-5"></i></a>
+          <a href="#" class="text-danger"><i class="bi bi-twitter fs-5"></i></a>
+          <a href="#" class="text-danger"><i class="bi bi-instagram fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-4 small text-muted">
+      &copy; 2025 MyCinema. All rights reserved.
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons CDN (if not already added) -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

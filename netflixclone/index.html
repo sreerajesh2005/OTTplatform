@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Who's watching? - Netflix</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background-color: #141414;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+    }
+
+    h1 {
+      margin-top: 100px;
+      margin-bottom: 50px;
+      font-size: 3rem;
+    }
+
+    .profile-container {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      flex-wrap: wrap;
+    }
+
+    .profile {
+      display: inline-block;
+      width: 140px;
+      cursor: pointer;
+      transition: transform 0.3s;
+    }
+
+    .profile:hover {
+      transform: scale(1.1);
+    }
+
+    .profile img {
+      width: 100%;
+      border-radius: 5px;
+      border: 3px solid transparent;
+    }
+
+    .profile:hover img {
+      border-color: white;
+    }
+
+    .profile-name {
+      margin-top: 10px;
+      font-size: 1rem;
+      color: #999;
+    }
+    .profile-name a{
+        text-decoration: none;
+        color: aliceblue;
+    }
+
+    .profile-name:hover {
+      color: white;
+    }
+
+    .manage-button {
+      margin-top: 50px;
+    }
+
+    .btn-manage {
+      background-color: transparent;
+      color: #999;
+      border: 1px solid #999;
+      padding: 10px 30px;
+      text-transform: uppercase;
+    }
+
+    .btn-manage:hover {
+      color: white;
+      border-color: white;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    // Check if user is logged in
+    if (!localStorage.getItem('isLoggedIn')) {
+      window.location.href = 'login.html';
+    }
+
+    // Get user data
+    const userData = JSON.parse(localStorage.getItem('userData'));
+  </script>
+
+  <div class="d-flex justify-content-end p-3">
+    <button class="btn btn-outline-light" onclick="logout()">Logout</button>
+  </div>
+
+  <h1>Who's watching?</h1>
+
+  <div class="profile-container">
+    <!-- Profile 1 -->
+    <div class="profile">
+      <img src="./netfilx/images/icon user (2).jpg" alt="User">
+      <div class="profile-name"> <a href="./netfilx/home.html">User</a></div>
+    </div>
+
+    <!-- Profile 2 -->
+    <div class="profile">
+      <img src="./netfilx/images/icon user (1).jpg" alt="Children">
+      <div class="profile-name"><a href="./nav.html"> Children </a></div>
+    </div>
+
+    <!-- Add Profile -->
+    <div class="profile">
+      <img src="https://cdn-icons-png.flaticon.com/512/1828/1828817.png" alt="Add" style="filter: grayscale(100%);">
+      <div class="profile-name"><a href="sign.html"> Add Profile </a></div>
+    </div>
+  </div>
+
+  <div class="manage-button">
+    <button class="btn btn-manage">Manage Profiles</button>
+  </div>
+
+  <script>
+    function logout() {
+      localStorage.removeItem('isLoggedIn');
+      window.location.href = 'login.html';
+    }
+  </script>
+</body>
+</html>
